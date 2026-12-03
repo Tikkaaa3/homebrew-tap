@@ -1,28 +1,28 @@
 class Ripgraph < Formula
   desc "Fast, standalone, zero-daemon Tree-sitter AST code graph and token-budgeted context packer"
   homepage "https://github.com/Tikkaaa3/ripgraph"
-  version "0.10.0"
+  version "0.10.1"
   license "MIT"
 
   on_macos do
     on_arm do
-      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.0/ripgraph-macos-arm64.tar.gz"
-      sha256 "f81fbae4b8c6a417f49c053d7b7bc08f1f58c4a4f9cf623c23581b1e694043ae"
+      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.1/ripgraph-macos-arm64.tar.gz"
+      sha256 "edff8353f767b349d680a5d3d9e642a5e6c7fe80c568c63814de714aa6dbf4fd"
     end
     on_intel do
-      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.0/ripgraph-macos-x64.tar.gz"
-      sha256 "6db0266d992a3d2a9148773a80b334cd59bbde8400cbdbe9381ffc282a09242b"
+      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.1/ripgraph-macos-x64.tar.gz"
+      sha256 "3241cd5453ca662d84a05eb13175019c1a8ee1cd90f0ca29df707bf82ddaa753"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.0/ripgraph-linux-arm64.tar.gz"
-      sha256 "aeaf18bb2a9dfd008803ce0b9fd97ee4ccca4976e743553e9e0c1e011ba05caa"
+      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.1/ripgraph-linux-arm64.tar.gz"
+      sha256 "9855dcf91167432f9f3d5036ca1722f8e406852cc423facaf6037aa3e9d13efa"
     end
     on_intel do
-      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.0/ripgraph-linux-x64.tar.gz"
-      sha256 "c50f4e65cfa1353e879b43dd2ddba335222254251b0bf2b7e09fea88ab6fe646"
+      url "https://github.com/Tikkaaa3/ripgraph/releases/download/v0.10.1/ripgraph-linux-x64.tar.gz"
+      sha256 "9faea975b06001a0fe852ec608e3933c522699b39388f864ca107fab4fc98d2f"
     end
   end
 
